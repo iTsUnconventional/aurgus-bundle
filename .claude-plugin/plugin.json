@@ -1,0 +1,55 @@
+{
+  "name": "aurgus",
+  "displayName": "Aurgus",
+  "version": "1.0.0",
+  "description": "Accounting figures you can check, computed and never estimated: the ASC 606 / 705-20 treatment of rebates, chargebacks, vendor rebates, and co-op and MDF payments; ASC 340-40 commission amortization; ASC 606 transaction-price allocation; and ASC 842 lease liability with its right-of-use schedule. Each answer shows the step-by-step math and the paragraph it relies on; no account is needed. With an Aurgus account, compute rebate, chargeback and billback accruals and settlements on your own files, where a named person certifies the terms and signs the close.",
+  "author": {
+    "name": "MyDeals Group LLC",
+    "url": "https://aurgus.com"
+  },
+  "homepage": "https://aurgus.com/connect/claude/",
+  "privacyPolicyUrl": "https://aurgus.com/privacy/",
+  "termsOfServiceUrl": "https://aurgus.com/terms/",
+  "supportUrl": "https://aurgus.com/support/",
+  "documentationUrl": "https://aurgus.com/connect/claude/",
+  "repository": "https://github.com/iTsUnconventional/aurgus-bundle",
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "rebate",
+    "rebate accrual",
+    "rebate settlement",
+    "ASC 705-20",
+    "chargeback",
+    "vendor rebate",
+    "billback",
+    "deductions",
+    "trade spend",
+    "co-op",
+    "MDF",
+    "special pricing",
+    "price protection",
+    "contra revenue",
+    "accounting",
+    "ASC 606",
+    "revenue recognition",
+    "ASC 340-40",
+    "commission amortization",
+    "ASC 842",
+    "lease accounting",
+    "month-end close"
+  ],
+  "mcpServers": {
+    "aurgus": {
+      "type": "http",
+      "url": "https://mcp.aurgus.com/api/mcp"
+    }
+  },
+  "classification": {
+    "work_department": "finance",
+    "object_acted_on": [
+      "finances",
+      "files-documents"
+    ]
+  }
+}
